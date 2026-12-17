@@ -1,0 +1,4 @@
+# clipper-toolkit uses only the Python standard library.
+# System requirements (install separately):
+#   ffmpeg + ffprobe on PATH
+#   a bold font: fonts-noto, fonts-dejavu, or fonts-liberation
